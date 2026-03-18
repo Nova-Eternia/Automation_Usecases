@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="3" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-15T18:20:18 IST" name="Suite" finished-at="2026-03-15T18:20:32 IST" duration-ms="13846">
+    <groups>
+    </groups>
+    <test started-at="2026-03-15T18:20:18 IST" name="Test" finished-at="2026-03-15T18:20:32 IST" duration-ms="13846">
+      <class name="com.selenium.automation.UseCase2.testCases.MainTest">
+        <test-method is-config="true" signature="atStart()[pri:0, instance:com.selenium.automation.UseCase2.testCases.MainTest@7fc44dec]" started-at="2026-03-15T18:20:06 IST" name="atStart" finished-at="2026-03-15T18:20:18 IST" duration-ms="12131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- atStart -->
+        <test-method is-config="true" signature="atClassStart()[pri:0, instance:com.selenium.automation.UseCase2.testCases.MainTest@7fc44dec]" started-at="2026-03-15T18:20:18 IST" name="atClassStart" finished-at="2026-03-15T18:20:18 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- atClassStart -->
+        <test-method signature="TC_01_VerifyNevigationToProduct()[pri:1, instance:com.selenium.automation.UseCase2.testCases.MainTest@7fc44dec]" started-at="2026-03-15T18:20:18 IST" name="TC_01_VerifyNevigationToProduct" finished-at="2026-03-15T18:20:27 IST" duration-ms="8732" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_01_VerifyNevigationToProduct -->
+        <test-method signature="TC_02_SortProductHighToLow()[pri:2, instance:com.selenium.automation.UseCase2.testCases.MainTest@7fc44dec]" started-at="2026-03-15T18:20:27 IST" name="TC_02_SortProductHighToLow" finished-at="2026-03-15T18:20:27 IST" duration-ms="340" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_02_SortProductHighToLow -->
+        <test-method signature="TC_03_VerifySortedProductHighToLow()[pri:3, instance:com.selenium.automation.UseCase2.testCases.MainTest@7fc44dec]" started-at="2026-03-15T18:20:27 IST" name="TC_03_VerifySortedProductHighToLow" finished-at="2026-03-15T18:20:29 IST" duration-ms="2085" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Products are NOT sorted High to Low expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Products are NOT sorted High to Low expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.selenium.automation.UseCase2.testCases.MainTest.TC_03_VerifySortedProductHighToLow(MainTest.java:45)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_03_VerifySortedProductHighToLow -->
+        <test-method signature="TC_04_SortProductLowToHigh()[pri:4, instance:com.selenium.automation.UseCase2.testCases.MainTest@7fc44dec]" started-at="2026-03-15T18:20:29 IST" name="TC_04_SortProductLowToHigh" finished-at="2026-03-15T18:20:29 IST" duration-ms="176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_04_SortProductLowToHigh -->
+        <test-method signature="TC_03_VerifySortedProductLowToHigh()[pri:5, instance:com.selenium.automation.UseCase2.testCases.MainTest@7fc44dec]" started-at="2026-03-15T18:20:29 IST" name="TC_03_VerifySortedProductLowToHigh" finished-at="2026-03-15T18:20:32 IST" duration-ms="2145" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Products are NOT sorted Low to High expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Products are NOT sorted Low to High expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.selenium.automation.UseCase2.testCases.MainTest.TC_03_VerifySortedProductLowToHigh(MainTest.java:57)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_03_VerifySortedProductLowToHigh -->
+        <test-method is-config="true" signature="atEnd()[pri:0, instance:com.selenium.automation.UseCase2.testCases.MainTest@7fc44dec]" started-at="2026-03-15T18:20:32 IST" name="atEnd" finished-at="2026-03-15T18:20:44 IST" duration-ms="11969" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- atEnd -->
+      </class> <!-- com.selenium.automation.UseCase2.testCases.MainTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+	<test thread-count="5" name="Test">
+		<listeners>
+			<listener class-name="com.selenium.automation.UseCase3.utilities.TestListeners" />
+		</listeners>
+		<classes>
+			<class
+				name="com.selenium.automation.UseCase3.testClasses.MainTest" />
+		</classes>
+	</test> <!-- Test -->
+</suite> <!-- Suite -->

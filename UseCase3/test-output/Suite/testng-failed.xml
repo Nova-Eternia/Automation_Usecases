@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]">
+  <listeners>
+    <listener class-name="com.selenium.automation.UseCase3.utilities.TestListeners"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="com.selenium.automation.UseCase3.testClasses.MainTest">
+        <methods>
+          <include name="atClassStart"/>
+          <include name="atStart"/>
+          <include name="TC_03"/>
+          <include name="atEnd"/>
+        </methods>
+      </class> <!-- com.selenium.automation.UseCase3.testClasses.MainTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
