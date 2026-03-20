@@ -6,7 +6,8 @@
 		</listeners>
 		<classes>
 			<class
-				name="com.selenium.automation.UseCase3.testClasses.MainTest" />
+				name="com.selenium.automation.UseCase3.testClasses.MinimumTest" />
+		
 		</classes>
 	</test> <!-- Test -->
 </suite> <!-- Suite -->

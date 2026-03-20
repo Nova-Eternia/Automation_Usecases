@@ -3,14 +3,15 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.selenium.automation.UseCase3.testClasses.MainTest">
+      <class name="com.selenium.automation.UseCase3.testClasses.MinimumTest">
         <methods>
-          <include name="atClassStart"/>
           <include name="atStart"/>
-          <include name="TC_03"/>
+          <include name="TC_02_SelectProductAndAddToBag"/>
+          <include name="atClassStart"/>
           <include name="atEnd"/>
+          <include name="TC_03_QuantityIncreasedAndPriceVerification"/>
         </methods>
-      </class> <!-- com.selenium.automation.UseCase3.testClasses.MainTest -->
+      </class> <!-- com.selenium.automation.UseCase3.testClasses.MinimumTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

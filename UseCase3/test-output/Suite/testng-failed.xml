@@ -9,9 +9,13 @@
       <class name="com.selenium.automation.UseCase3.testClasses.MainTest">
         <methods>
           <include name="atClassStart"/>
+          <include name="TC_08"/>
           <include name="atStart"/>
-          <include name="TC_03"/>
+          <include name="TC_07"/>
           <include name="atEnd"/>
+          <include name="TC_06"/>
+          <include name="TC_05"/>
+          <include name="TC_04"/>
         </methods>
       </class> <!-- com.selenium.automation.UseCase3.testClasses.MainTest -->
     </classes>

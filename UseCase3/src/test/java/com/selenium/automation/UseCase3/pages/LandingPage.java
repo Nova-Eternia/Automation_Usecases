@@ -26,11 +26,20 @@ public class LandingPage {
 	@FindBy(css="div[class='desktop-query'] a[class='desktop-submit']")
 	WebElement searchLogo;
 	
-	public void searchProduct(String item) {
-		// searching Product.
-		wait.until(ExpectedConditions.visibilityOf(searchBox));
-		searchBox.sendKeys(item);
-		wait.until(ExpectedConditions.elementToBeClickable(searchLogo));
-		searchLogo.click();
+	public boolean searchProduct(String item) {
+	    wait.until(ExpectedConditions.visibilityOf(searchBox));
+	    searchBox.sendKeys(item);
+
+	    // Check actual input value instead of isEnabled()
+	    String inputValue = searchBox.getAttribute("value");
+
+	    if (inputValue != null && !inputValue.trim().isEmpty()) {
+	        wait.until(ExpectedConditions.elementToBeClickable(searchLogo));
+	        searchLogo.click();
+	        wait.until(ExpectedConditions.urlContains(item.toLowerCase()));
+	        return true;
+	    } else {
+	        return false;
+	    }
 	}
 }

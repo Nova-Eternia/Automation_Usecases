@@ -28,10 +28,12 @@ public class ProductPage {
 	public void chooseSize(String size) throws Exception {
 		List<WebElement> sizeList = driver
 				.findElements(By.cssSelector("div[class='size-buttons-tipAndBtnContainer'] button p"));
+		System.out.println(sizeList);
 		for (WebElement x : sizeList) {
-			String splitList = x.getText().split("Rs")[0];
-			System.out.println(splitList);
-			if (splitList.contains(size)) {
+
+//			String splitList = x.getText().split("Rs")[0];
+			System.out.println(x.getText());
+			if (x.getText().contains(size)) {
 				x.click();
 			}
 		}
@@ -46,7 +48,6 @@ public class ProductPage {
 	public void clickBagLogo() {
 		wait.until(ExpectedConditions.elementToBeClickable(bagLogo));
 		bagLogo.click();
-
 	
 	}
 }
